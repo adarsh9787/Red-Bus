@@ -1,0 +1,32 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+h1{
+    color: blue;
+    background-color: black;
+    text-align-last: center;
+}
+.para1{
+      font-size: 25px;  
+      color: orange;  
+}
+h2{
+    color: pink;
+    background-color: red;
+    text-align: left;
+    
+}
+.para2{
+    font-size: 20px;
+    color: green;
+}
+h3{
+    color: aqua;
+    background-color: beige;
+    text-align: right;
+}
+#third{
+    font-size: 15px;
+    color: blueviolet;
+}

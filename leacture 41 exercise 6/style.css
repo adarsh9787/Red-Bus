@@ -1,0 +1,39 @@
+
+
+.logo img{
+width: 164px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.right ul{
+    display: flex;
+    gap: 35px;
+}
+.right ul{
+    list-style: none;
+}
+h1{
+    text-align: center;
+    color: rgb(88, 88, 88);
+}
+span{
+    color: rgb(25, 25, 25);
+}
+p{
+    text-align: center;
+    margin: 0 50px;
+}
+.box{
+    background-color: rgb(8, 252, 252);
+    height: 50px;
+    margin: 0 200px;
+    border-radius: 20px;
+}
+h5{
+    text-align: center;
+    padding: 18px;
+
+}

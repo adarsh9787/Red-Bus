@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RedBus Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <header class="header">
+
+  <!-- LEFT -->
+  <div class="left">
+
+    <!-- BUS TICKETS -->
+    <div class="dropdown">
+      <div class="menu-item" onclick="toggleMenu('busMenu')">
+        BUS TICKETS
+      </div>
+      <div class="dropdown-content" id="busMenu">
+
+        <div class="sub-dropdown">
+          <p onclick="toggleSubMenu('busSub1')">Search ▶</p>
+          <div class="sub-menu" id="busSub1">
+            <p>Search Bus</p>
+            <p>Top Routes</p>
+          </div>
+        </div>
+
+        <div class="sub-dropdown">
+          <p onclick="toggleSubMenu('busSub2')">Offers ▶</p>
+          <div class="sub-menu" id="busSub2">
+            <p>Discounts</p>
+            <p>Coupons</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- rPool -->
+    <div class="dropdown">
+      <div class="menu-item" onclick="toggleMenu('rpoolMenu')">
+        rPool New
+      </div>
+      <div class="dropdown-content" id="rpoolMenu">
+
+        <div class="sub-dropdown">
+          <p onclick="toggleSubMenu('rpoolSub1')">Carpool ▶</p>
+          <div class="sub-menu" id="rpoolSub1">
+            <p>Find Ride</p>
+            <p>Offer Ride</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- BUS HIRE -->
+    <div class="dropdown">
+      <div class="menu-item" onclick="toggleMenu('hireMenu')">
+        BUS HIRE
+      </div>
+      <div class="dropdown-content" id="hireMenu">
+
+        <div class="sub-dropdown">
+          <p onclick="toggleSubMenu('hireSub1')">Rent ▶</p>
+          <div class="sub-menu" id="hireSub1">
+            <p>Outstation</p>
+            <p>Local</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CENTER -->
+  <div class="logo">redBus</div>
+
+  <!-- RIGHT -->
+  <div class="right">
+
+    <!-- MANAGE BOOKING -->
+    <div class="dropdown">
+      <div class="menu-item" onclick="toggleMenu('manageMenu')">
+        MANAGE BOOKING ▼
+      </div>
+      <div class="dropdown-content" id="manageMenu">
+
+        <div class="sub-dropdown">
+          <p onclick="toggleSubMenu('viewSub')">View Ticket ▶</p>
+          <div class="sub-menu" id="viewSub">
+            <p>By Ticket No</p>
+            <p>By Mobile</p>
+          </div>
+        </div>
+
+        <div class="sub-dropdown">
+          <p onclick="toggleSubMenu('cancelSub')">Cancel ▶</p>
+          <div class="sub-menu" id="cancelSub">
+            <p>Cancel Ticket</p>
+            <p>Refund Status</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+  <div class="search-box">
+    <input type="text" placeholder="Source">
+    <input type="text" placeholder="Destination">
+    <input type="date">
+    <button>Search Bus</button>
+  </div>
+</section>
+
+<!-- SAFETY -->
+<div class="safety">
+  <div>
+    <h4>Introducing Safety+ Program</h4>
+    <p>A unique certification program that ensures safety in all buses</p>
+  </div>
+  <button class="know-btn">Know More</button>
+</div>
+
+<!-- OFFERS -->
+<section class="offers">
+
+  <div class="card red">
+    <h3>Journey For Dreams</h3>
+    <p>Use code FIRST</p>
+  </div>
+
+  <div class="card yellow">
+    <h3>Amazon Pay Offer</h3>
+    <p>Use code FIRST</p>
+  </div>
+
+  <div class="card blue">
+    <h3>10% Discount</h3>
+    <p>Use code FIRST</p>
+  </div>
+
+</section>
+
+
+<!-- TRACK BUS SECTION -->
+<section class="track">
+
+  <div class="track-left">
+    <img src="https://cdn-icons-png.flaticon.com/512/854/854878.png" alt="bus">
+  </div>
+
+  <div class="track-right">
+    <h3>TRACK MY BUS - Smarter Way To Travel</h3>
+    <p>
+      Track your bus with our 'Track My Bus' feature and know the exact location in real-time.
+    </p>
+    <button class="track-btn">KNOW MORE</button>
+  </div>
+
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div>
+    <h2>10,000</h2>
+    <p>Buses</p>
+  </div>
+  <div>
+    <h2>60,000</h2>
+    <p>Routes</p>
+  </div>
+  <div>
+    <h2>40,000</h2>
+    <p>Users</p>
+  </div>
+</div>
+
+
+<section class="promise">
+
+  <h2>WE PROMISE TO DELIVER</h2>
+
+  <div class="promise-cards">
+
+    <div class="p-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png">
+      <p>SAFETY+</p>
+    </div>
+
+    <div class="p-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png">
+      <p>SUPERIOR SERVICE</p>
+    </div>
+
+    <div class="p-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png">
+      <p>LOWEST PRICE</p>
+    </div>
+
+    <div class="p-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1484/1484848.png">
+      <p>UNMATCHED BENEFITS</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="awards">
+  <h3>AWARDS AND RECOGNITION</h3>
+
+  <div class="award-logos">
+
+    <div class="award-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Business_Standard_Logo.png">
+      <p>Most Innovative Company</p>
+    </div>
+
+    <div class="award-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Brand_Trust_Report.png">
+      <p>Most Trusted Brand</p>
+    </div>
+
+    <div class="award-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Eye_for_Travel.png">
+      <p>Mobile Innovation Award</p>
+    </div>
+
+  </div>
+</section>
+ 
+<section class="global">
+  <h3>OUR GLOBAL PRESENCE</h3>
+
+  <div class="countries">
+
+    <div class="country">
+      <img src="https://flagcdn.com/w80/co.png">
+      <p>COLOMBIA</p>
+    </div>
+
+    <div class="country">
+      <img src="https://flagcdn.com/w80/in.png">
+      <p>INDIA</p>
+    </div>
+
+    <div class="country">
+      <img src="https://flagcdn.com/w80/id.png">
+      <p>INDONESIA</p>
+    </div>
+
+    <div class="country">
+      <img src="https://flagcdn.com/w80/my.png">
+      <p>MALAYSIA</p>
+    </div>
+
+    <div class="country">
+      <img src="https://flagcdn.com/w80/pe.png">
+      <p>PERU</p>
+    </div>
+
+    <div class="country">
+      <img src="https://flagcdn.com/w80/sg.png">
+      <p>SINGAPORE</p>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="numbers">
+  <h3>THE NUMBERS ARE GROWING</h3>
+
+  <div class="num-box">
+    <div>
+      <h2>23 M</h2>
+      <p>Customers</p>
+    </div>
+
+    <div>
+      <h2>2600</h2>
+      <p>Operators</p>
+    </div>
+
+    <div>
+      <h2>180+ M</h2>
+      <p>Bus Tickets</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+
+  <div class="footer-top">
+
+    <div>
+      <h4>Book</h4>
+      <p>Bus Tickets</p>
+      <p>Bus Hire</p>
+      <p>Tempo Traveller</p>
+    </div>
+
+    <div>
+      <h4>About</h4>
+      <p>About Us</p>
+      <p>Contact Us</p>
+    </div>
+
+    <div>
+      <h4>Info</h4>
+      <p>T&C</p>
+      <p>Privacy Policy</p>
+      <p>FAQ</p>
+    </div>
+
+    <div>
+      <h4>Global Sites</h4>
+      <p>India</p>
+      <p>Singapore</p>
+      <p>Malaysia</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 redBus Clone. All rights reserved</p>
+  </div>
+
+</footer>
+
+
+
+
+
+</body>
+</html>

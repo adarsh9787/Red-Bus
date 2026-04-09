@@ -1,0 +1,19 @@
+
+body{
+    background-color: white;
+}
+.color{
+display: flex;
+justify-content: left;
+background-color: blueviolet;
+color: white;
+padding: 0%;
+margin: 0px;
+
+
+}
+h5{
+    padding: 10px;
+    margin: 0px;
+    
+}
